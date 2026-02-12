@@ -1,0 +1,22 @@
+Group Members: Tyler McBride, Wilkin De Los Santos
+
+We want to make a Texas Hold’em poker game including a game engine and a
+playable TUI. The engine will deal with blinds, betting rounds, pot
+accounting, showdown resolution, stacks, and dealing. The TUI will run
+the game, displaying the state for each “street”, including current
+bet, pot size, turns, hole cards, etc., and control user actions.
+
+Additionally, to make sure we enforce the rules independent of the UI,
+we will structure the project with an IO layer and a testable core that
+implements state transitions and rules. The project will support a
+complete hand from start to finish (shuffles, dealing, flop, turn,
+river) and implement correct tie-breaking behavior.
+
+We will implement no-limit betting with options to fold, check, call,
+bet, and raise; legality checks will enforce rules. Every player's
+contribution will be tracked across rounds and stacks updated
+accordingly. We will also handle all-in scenarios with side pots so
+that chip distributions remain accurate for different all-ins. One
+person will focus mainly on the core engine, while the other will
+implement the terminal UI, parse input, and clearly display errors for
+illegal actions.
